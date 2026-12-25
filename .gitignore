@@ -1,0 +1,44 @@
+# Secretos y credenciales (NUNCA subir a git)
+google-services.json
+GoogleService-Info.plist
+keystore.properties
+*.jks
+*.keystore
+*.p12
+.env
+.env.*
+!.env.example
+
+# Android / Gradle
+.gradle/
+build/
+**/build/
+local.properties
+*.apk
+*.aab
+*.ap_
+*.dex
+.idea/
+*.iml
+
+# Godot 4
+.godot/
+export_presets.cfg
+
+# Unity
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+
+# Config local del usuario
+studio.config.json
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+Desktop.ini
+__pycache__/
+*.pyc

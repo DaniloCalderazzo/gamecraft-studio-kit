@@ -1,0 +1,39 @@
+{
+  "brandName": "MiEstudio",
+  "brandSlug": "mi-estudio",
+  "gameSuffix": "Craft",
+  "skillPrefix": "gc",
+  "taglineEs": "Juegos minimalistas. Sin publicidad. Hechos con IA.",
+  "taglineEn": "Minimalist games. Zero ads. Made with AI.",
+  "packageBase": "com.miestudio",
+  "languages": ["es", "en"],
+  "badges": {
+    "es": ["SIN PUBLICIDAD", "HECHO CON IA"],
+    "en": ["ZERO ADS", "MADE WITH AI"]
+  },
+  "colors": {
+    "bgDark": "#0E1014",
+    "panelDark": "#14161A",
+    "bgLight": "#F7F7F8",
+    "accentDark": "#F59E0B",
+    "accentLight": "#D97706"
+  },
+  "fonts": {
+    "display": "Outfit",
+    "ui": "Plus Jakarta Sans",
+    "mono": "JetBrains Mono"
+  },
+  "firebase": {
+    "enabled": false,
+    "projectId": "tu-proyecto-firebase",
+    "projectNumber": "TU_PROJECT_NUMBER"
+  },
+  "links": {
+    "contactEmail": "contacto@tu-dominio.com",
+    "donateUrl": "https://tu-sitio.com/donar",
+    "playStoreUrl": "https://play.google.com/store/apps/dev?id=TU_ID"
+  },
+  "workspaceDir": "./mi-workspace-juegos",
+  "workspaceName": "mi-workspace-juegos",
+  "initGit": true
+}

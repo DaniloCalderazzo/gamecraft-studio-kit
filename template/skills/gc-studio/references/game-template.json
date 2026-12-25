@@ -1,0 +1,51 @@
+{
+  "schemaVersion": "1.0",
+  "id": "<juego>",
+  "name": "<Juego>{{GAME_SUFFIX}}",
+  "packageId": "{{PACKAGE_BASE}}.<juego>",
+  "entryMode": "reference",
+  "dimension": "2d",
+  "engine": "kotlin_compose",
+  "languages": ["es", "en"],
+  "version": {
+    "versionName": "0.1.0",
+    "versionCode": 1
+  },
+  "theme": {
+    "baseModes": ["dark", "light"],
+    "primaryAccent": "{{ACCENT_DARK}}",
+    "extendedPalette": [],
+    "extraThemes": [],
+    "approvedByUser": false
+  },
+  "firebase": {
+    "projectId": "{{FIREBASE_PROJECT_ID}}",
+    "enabled": true,
+    "collections": {
+      "profiles": "<juego>_profiles",
+      "leaderboard": "<juego>_monthly_leaderboard"
+    },
+    "configured": false
+  },
+  "gates": {
+    "gate1_concept_engine": { "approved": false, "date": null, "notes": "" },
+    "gate2_design_palette_ui": { "approved": false, "date": null, "notes": "" },
+    "gate3_qa_release": { "approved": false, "date": null, "notes": "" }
+  },
+  "phases": {
+    "idea": { "status": "pending", "outputs": [] },
+    "arquitectura": { "status": "pending", "outputs": [] },
+    "diseno": { "status": "pending", "outputs": [] },
+    "desarrollo": { "status": "pending", "outputs": [] },
+    "qa": { "status": "pending", "outputs": [] },
+    "publicacion": { "status": "pending", "outputs": [] },
+    "postlanzamiento": { "status": "pending", "outputs": [] }
+  },
+  "store": {
+    "playStoreUrl": null,
+    "donateUrl": null,
+    "privacyPolicyUrl": null,
+    "listedOnWebsite": false
+  },
+  "releases": []
+}
